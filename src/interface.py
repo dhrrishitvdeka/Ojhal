@@ -27,7 +27,7 @@ def head(title, prefix="", active="Evidence", replay=True):
         ("Evidence", "ojhal_master_report.html"),
     ]
     if replay:
-        links.append(("Replay", "ojhal_real_indian_demo.mp4"))
+        links.append(("Demo Video", "Ojhal_Card03_Demo_Video.mp4"))
     nav = ""
     if prefix is not None:
         for label, url in links:

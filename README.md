@@ -18,7 +18,7 @@ Ojhal runs offline on Indian public datasets and user-supplied field surveys. No
 - [NHAI four-corridor records (DOI 10.5281/zenodo.16946653)](https://doi.org/10.5281/zenodo.16946653): deduplicated retrospective highway crash context.
 - OpenStreetMap Tamil Nadu rural stops (`SH95`, `NH381B`): mapped two-lane village bus stops with parametric speed sweeps across a 200 m upstream approach corridor.
 
-Open the [master evidence report](outputs/ojhal_master_report.html), the [offline interactive workbench](outputs/ojhal_interactive_workbench.html), or the [Indian trajectory replay](outputs/ojhal_real_indian_demo.mp4) after extracting the archive. All three run locally without a server.
+Open the [master evidence report](outputs/ojhal_master_report.html), the [offline interactive workbench](outputs/ojhal_interactive_workbench.html), or the [demo video](outputs/Ojhal_Card03_Demo_Video.mp4) after extracting the archive. All three run locally without a server.
 
 **Field workflow.** One fixed roadside camera, surveyed ground control points, timed vehicle passes, and physical sightline checks produce a local audit. Ojhal compares a baseline against farside signs and markings, speed calming, a recessed bus bay with calming, and a recessed bus bay with calming plus a 20 m pedestrian guardrail. The tool prints unit-rate cost estimates, uncertainty bounds, and residual deficits for engineering review. No face extraction, plate reading, or remote video upload is used.
 
@@ -160,15 +160,15 @@ Road width is assumed to be 7 m with a 200 m upstream approach corridor so unobs
 
 ## 7. Demo Video and Pitch Deck
 
-[INSERT PUBLIC GOOGLE DRIVE DEMO VIDEO LINK BEFORE ZIPPING]
+Demo Video: https://drive.google.com/file/d/1gh1WU72COg_7CBQrxEgCWeqjPfkMZP-D/view?usp=sharing
 
-[INSERT PUBLIC GOOGLE DRIVE PITCH DECK LINK BEFORE ZIPPING]
+Pitch Deck: Submitted directly via hackathon portal file upload (Ojhal_Card04_Pitch_Deck.pdf, 10 slides, Team KICK).
 
 ## 8. Team
 
 | Role | Name |
 |---|---|
-| Field survey and site coordination | |
-| Geometry and tracking | |
-| Validation and engineering review | |
-| Visualisation and presentation | |
+| Team Leader, System Architecture and Field Coordination | Paras Dwivedi |
+| Indian Datasets and Statistical Validation | Md Jahiruddin Ahmed |
+| IRC Physics, Stress Testing and PWD Costing | Kunwar Vedant Pratap Singh |
+| Interactive Workbench, Visualization and Reporting | Shaily Patel |

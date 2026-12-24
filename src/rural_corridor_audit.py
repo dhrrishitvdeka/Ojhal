@@ -134,7 +134,7 @@ def run():
             entry = dict(sens_summaries[idx], label=PARTIAL_CALMING_LABEL)
             site["partial_calming_sensitivity"].append(entry)
         sites.append(site)
-        replay_exists = (OUT.parent / "ojhal_real_indian_demo.mp4").is_file()
+        replay_exists = (OUT.parent / "Ojhal_Card03_Demo_Video.mp4").is_file()
         info = head(name, "../", replay=replay_exists)
         info += f"""<main class="paper"><div class="eyebrow">Tamil Nadu · {escape(site["ref"])} · Mapped stop</div>
         <h1>{escape(name)}</h1><p>{escape(site["road"])}</p>
